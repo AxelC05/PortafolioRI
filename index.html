@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RI Portafolio | Redes Informáticas</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#e3b3bf",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#e0d8da",
+                    "tertiary-fixed-dim": "#cfc4c6",
+                    "surface-bright": "#fcf7f8",
+                    "on-tertiary-container": "#aba0a2",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#ece2e4",
+                    "on-primary-fixed": "#2d0a15",
+                    "surface-tint": "#8c4a5c",
+                    "tertiary": "#2a2224",
+                    "on-tertiary-fixed-variant": "#4c4144",
+                    "on-surface-variant": "#4d4245",
+                    "surface-container-high": "#ebe4e5",
+                    "surface-container": "#f1eaeb",
+                    "surface-container-highest": "#e6dee0",
+                    "inverse-surface": "#352f30",
+                    "secondary-container": "#f3dde2",
+                    "on-tertiary-fixed": "#1f1719",
+                    "outline-variant": "#d0c3c6",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed": "#fadce3",
+                    "on-primary": "#ffffff",
+                    "secondary": "#7a5b62",
+                    "on-primary-fixed-variant": "#5c2535",
+                    "on-secondary-fixed": "#2a151b",
+                    "on-surface": "#1f1a1b",
+                    "on-error-container": "#93000a",
+                    "background": "#fcf7f8",
+                    "surface": "#fcf7f8",
+                    "tertiary-container": "#40373a",
+                    "tertiary-fixed": "#ece0e2",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#d6bec4",
+                    "on-secondary-fixed-variant": "#5b4249",
+                    "inverse-on-surface": "#f9eeef",
+                    "inverse-primary": "#e3b3bf",
+                    "on-background": "#1f1a1b",
+                    "primary": "#6b2f40",
+                    "on-secondary-container": "#6f5158",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#f0b8c4",
+                    "secondary-fixed": "#f3dde2",
+                    "surface-container-low": "#f7f0f1",
+                    "outline": "#7f7377",
+                    "on-error": "#ffffff",
+                    "primary-container": "#843f52"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "label-md": ["JetBrains Mono"],
+                    "display": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #fcf7f8; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .document-card:hover {
+            border-color: #7a5b62;
+            background-color: rgba(107, 47, 64, 0.03);
+        }
+        .tab-panel.hidden { display: none; }
+        .tab-btn {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+            text-align: left;
+            padding: 12px 20px;
+            border-left: 3px solid transparent;
+            color: #4d4245;
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            transition: all 0.15s ease-in-out;
+        }
+        .tab-btn:hover {
+            background-color: rgba(107, 47, 64, 0.05);
+            color: #6b2f40;
+        }
+        .tab-btn.active-tab {
+            border-left-color: #6b2f40;
+            background-color: rgba(107, 47, 64, 0.08);
+            color: #6b2f40;
+            font-weight: 600;
+        }
+        .tab-btn-mobile {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 12px 16px;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            color: #4d4245;
+            font-size: 14px;
+        }
+        .tab-btn-mobile.active-tab {
+            border-bottom-color: #6b2f40;
+            color: #6b2f40;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+
+<script id="site-data">
+    const SITE_DATA = {
+        autores: ["Aisleisy Concepción", "Axel Caballero", "Yuleisy Suira"],
+
+        laboratorios: [
+            { titulo: "Laboratorio 1 - Medición de Ancho de Banda", descripcion: "Relacionar ancho de banda y capacidad de transmisión", fecha: "agosto 27, 2026", pdf: "docs/assignments/labs/Laboratorio 1 RI - Aisleisy, Axel, Yuleisy.pdf" },
+            { titulo: "Laboratorio 2 - Medios de transmisión", descripcion: "Investigación sobre los medios de transmisión guiados y no guiados utilizados en las redes de comunicación", fecha: "septiembre 3, 2026", pdf: "docs/assignments/labs/Laboratorio 2 RI - Aisleisy, Axel, Yuleisy.pdf" },
+            { titulo: "Laboratorio 3 - Identificación básica de equipos de Interconexión de Redes", descripcion: "Identificación de las características, funciones y aplicaciones de los equipos de interconexión de redes y su importancia en las comunicaciones.", fecha: "septiembre 10, 2026", pdf: "docs/assignments/labs/Laboratorio 3 RI - Aisleisy, Axel, Yuleisy.pdf" },
+            { titulo: "Laboratorio 4 - Segmentación de Redes usando VLAN o Redes Inalámbricas", descripcion: "Reconocimiento de las funciones y características de los equipos de interconexión de redes, comprensión de su utilidad e importancia para establecer y mantener la comunicación entre dispositivos.", fecha: "octubre 9, 2026", pdf: "docs/assignments/labs/Laboratorio 4 RI - Aisleisy, Axel, Yuleisy.pdf" },
+            { titulo: "Laboratorio 5 - Tipos de seguridad en redes", descripcion: "Investigación sobre un tema de seguridad de redes y elaborar una presentación que explique sus funciones, características, implementación y ejemplos prácticos.", fecha: "octubre 28, 2026", pdf: "docs/assignments/labs/Laboratorio 5 RI - Aisleisy, Axel, Yuleisy.pdf" },
+            { titulo: "Laboratorio 6 - Investigación y Demostración de Mecanismos de Seguridad de Red", descripcion: "Análisis y demostración práctica del mecanismo de seguridad de redes empresariales presentado en el Lab5.", fecha: "noviembre 11, 2026", pdf: "docs/assignments/labs/Laboratorio 6 RI - Aisleisy, Axel, Yuleisy.pdf" }
+        ],
+
+        parciales: [
+            { titulo: "Parcial 1 — Aisleisy", descripcion: "Resolución del primer parcial", pdf: "docs/assignments/midterms/Parcial 1 - Aisleisy Concepción.pdf"},
+            { titulo: "Parcial 1 — Axel", descripcion: "Resolución del primer parcial", pdf: "docs/assignments/midterms/Parcial 1 - Axel Caballero.pdf" },
+            { titulo: "Parcial 1 — Yuleisy", descripcion: "Resolución del primer parcial", pdf: "docs/assignments/midterms/Parcial 1 - Yuleisy Suira.pdf" },
+            { titulo: "Parcial 2 — Aisleisy", descripcion: "Resolución del segundo parcial", pdf: "docs/assignments/midterms/Parcial 2 - Aisleisy Concepción.pdf"},
+            { titulo: "Parcial 2 — Axel", descripcion: "Resolución del segundo parcial", pdf: "docs/assignments/midterms/Parcial 2 - Axel Caballero.pdf" },
+            { titulo: "Parcial 2 — Yuleisy", descripcion: "Resolución del segundo parcial", pdf: "docs/assignments/midterms/Parcial 2 - Yuleisy Suira.pdf" },
+            { titulo: "Parcial 3 — Aisleisy", descripcion: "Resolución del tercer parcial", pdf: "docs/assignments/midterms/Parcial 3 - Aisleisy Concepción.pdf"},
+            { titulo: "Parcial 3 — Axel", descripcion: "Resolución del tercer parcial", pdf: "docs/assignments/midterms/Parcial 3 - Axel Caballero.pdf" },
+            { titulo: "Parcial 3 — Yuleisy", descripcion: "Resolución del tercer parcial", pdf: "docs/assignments/midterms/Parcial 3 - Yuleisy Suira.pdf" }
+        ],
+
+        proyectos: [
+            { titulo: "Proyecto de Redes 1: Mecanismos de Seguridad para redes. Caso práctico: Banca en Línea y Análisis de una Transferencia de Fondos Ilícita", descripcion: "Análisis de los mecanismos de seguridad utilizados en la banca en línea, incluyendo su infraestructura tecnológica y posibles vulnerabilidades. Evaluación de un caso de fraude electrónico y propuesta de soluciones para prevenir, detectar y responder ante estos ataques.", boton: "Ver PDF", link: "docs/assignments/projects/Proyecto 1 RI - Aisleisy, Axel, Yuleisy.pdf" }
+        ],
+
+        proyectoFinal: {
+            articulo: { descripcion: "Funcionamiento e implementación básica de portales cautivos para controlar el acceso a redes inalámbricas.", pdf: "docs/assignments/projects/Proyecto 2 RI - Aisleisy, Axel, Yuleisy.pdf" },
+            presentacion: { descripcion: "Presentación de la implementación de un portal cautivo para el control de acceso a una red Wi-Fi.", pdf: "docs/assignments/projects/Presentación P2 RI - Aisleisy, Axel, Yuleisy.pdf" },
+        },
+
+        syllabus: "docs/course_contents/0761 REDES INFORMATICAS - Y. Castillo.pdf",
+
+        contenidoCurso: [
+            { titulo: "Programa del Curso", descripcion: "Descripción y contenido de la asignatura", pdf: "docs/course_contents/0761 REDES INFORMATICAS - Y. Castillo.pdf" }
+        ],
+
+        materiales: [
+            {
+                modulo: "Módulo 1 — Infraestructura de red, Cisco Packet Tracer, Proveedores de cables y Redes",
+                items: [
+                    { titulo: "Infraestructura de red", descripcion: "Introducción a las redes, su infraestructura y el manejo de herramientas para su implementación.", pdf: "docs/materials/module1/Modulo I_Infraestrutura de red.pdf" },
+                    { titulo: "CISCO PACKET TRACER", descripcion: "Introducción a Cisco Packet Tracer para el diseño y simulación de redes", pdf: "docs/materials/module1/Módulo1 CISCO PACKET TRACER.pdf" },
+                    { titulo: "Proveedores de cables", descripcion: "Proveedores y tipos de cableado utilizados en redes", pdf: "docs/materials/module1/Módulo1 PROVEEDORES DE CABLES.pdf" },
+                    { titulo: "Redes", descripcion: "Folleto resumen del módulo 1", pdf: "docs/materials/module1/Módulo1 REDES.pdf" }
+                ]
+            },
+            {
+                modulo: "Módulo 2 — Direccionamiento IP",
+                items: [
+                    { titulo: "Direcciones IP", descripcion: "Contenido y práctica sobre el direccionamiento IP", pdf: "docs/materials/module2/MODULO II_Direcciones IP.pdf" },
+                    { titulo: "Práctica de direccionamiento", descripcion: "Ejercicios prácticos de direccionamiento IP", pdf: "docs/materials/module2/PRACTICA DIRECCIONAMIENTO.pdf" }
+                ]
+            },
+            {
+                modulo: "Módulo 3 — Segmentación de redes",
+                items: [
+                    { titulo: "Segmentación de red", descripcion: "Contenido sobre la Segmentación de red", pdf: "docs/materials/module3/MODULO III_SEGMENTACION DE RED.pdf" }
+                ]
+            }
+        ]
+    };
+</script>
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface border-b border-outline-variant transition-all duration-200 ease-in-out">
+<div class="flex items-center justify-between h-16 w-full px-6 md:px-10">
+
+    <!-- Título -->
+    <div class="flex-1 max-w-lg font-headline-md text-headline-md font-bold text-primary leading-tight">
+        Redes Informáticas
+    </div>
+
+    <!-- Menú (se adapta según la pestaña activa) -->
+    <div class="hidden md:flex gap-gutter font-body-md text-body-md flex-shrink-0 mx-8">
+        <div class="nav-links hidden gap-gutter" data-navfor="asignaciones">
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#laboratorios">Laboratorios</a>
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#parciales">Parciales</a>
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#proyectos">Proyectos</a>
+        </div>
+        <div class="nav-links flex gap-gutter" data-navfor="curso">
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#presentacion">Presentación</a>
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#programa">Programa</a>
+        </div>
+        <div class="nav-links hidden gap-gutter" data-navfor="materiales">
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#modulo1">Módulo 1</a>
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#modulo2">Módulo 2</a>
+            <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#modulo3">Módulo 3</a>
+        </div>
+    </div>
+
+    <!-- Integrantes -->
+    <div class="text-primary font-body-md text-body-md flex-shrink-0 whitespace-nowrap">
+        Aisleisy, Axel, Yuleisy
+    </div>
+
+</div>
+</nav>
+<div class="pt-16 md:flex">
+
+<!-- Sidebar de pestañas (desktop) -->
+<aside class="hidden md:flex md:flex-col md:w-60 md:fixed md:top-16 md:left-0 md:h-[calc(100vh-4rem)] border-r border-outline-variant bg-surface-container-lowest py-8 gap-1 z-40 overflow-y-auto">
+<button class="tab-btn active-tab" data-tab="curso" onclick="switchTab('curso')">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+Contenido del Curso
+</button>
+<button class="tab-btn" data-tab="asignaciones" onclick="switchTab('asignaciones')">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+Asignaciones
+</button>
+<button class="tab-btn" data-tab="materiales" onclick="switchTab('materiales')">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+Materiales
+</button>
+</aside>
+
+<!-- Barra de pestañas (mobile) -->
+<div class="md:hidden fixed top-16 left-0 w-full z-40 bg-surface border-b border-outline-variant flex overflow-x-auto">
+<button class="tab-btn-mobile active-tab" data-tab="curso" onclick="switchTab('curso')">
+<span class="material-symbols-outlined text-lg" data-icon="menu_book">menu_book</span> Contenido del Curso
+</button>
+<button class="tab-btn-mobile" data-tab="asignaciones" onclick="switchTab('asignaciones')">
+<span class="material-symbols-outlined text-lg" data-icon="assignment">assignment</span> Asignaciones
+</button>
+<button class="tab-btn-mobile" data-tab="materiales" onclick="switchTab('materiales')">
+<span class="material-symbols-outlined text-lg" data-icon="folder_open">folder_open</span> Materiales
+</button>
+</div>
+
+<div class="md:pl-60 w-full">
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-14 md:pt-0">
+
+<!-- ===================== PANEL: ASIGNACIONES ===================== -->
+<div id="panel-asignaciones" class="tab-panel hidden">
+
+<!-- Laboratorios Section -->
+<section class="py-20 pt-16 md:pt-20" id="laboratorios">
+<div class="flex items-baseline gap-4 mb-12">
+<div class="w-1 h-8 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Laboratorios</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(10 Documentos)</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter" id="laboratorios-container"></div>
+<script>
+    document.getElementById('laboratorios-container').innerHTML = SITE_DATA.laboratorios.map(lab => `
+        <a href="${lab.pdf ? encodeURI(lab.pdf) : '#'}" target="_blank" rel="noopener" class="document-card group bg-surface-container-lowest border border-outline-variant p-gutter flex flex-col gap-4 transition-all cursor-pointer ${lab.pdf ? '' : 'pointer-events-none opacity-60'}">
+            <div class="flex justify-between items-start">
+                <span class="material-symbols-outlined text-primary text-4xl" data-icon="picture_as_pdf">picture_as_pdf</span>
+                <span class="font-label-sm text-label-sm text-outline">PDF</span>
+            </div>
+            <div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">${lab.titulo}</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">${lab.descripcion}</p>
+            </div>
+            <div class="mt-auto pt-4 border-t border-outline-variant flex justify-between items-center">
+                <span class="font-label-sm text-label-sm">${lab.fecha}</span>
+                <span class="text-primary font-label-md text-label-md flex items-center gap-1">Ver <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span></span>
+            </div>
+        </a>
+    `).join('');
+</script>
+</section>
+<!-- Parciales Section -->
+<section class="py-20 border-t border-outline-variant" id="parciales">
+<div class="flex items-baseline gap-4 mb-12">
+<div class="w-1 h-8 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Parciales</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(6 Exámenes)</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter" id="parciales-container"></div>
+<script>
+    document.getElementById('parciales-container').innerHTML = SITE_DATA.parciales.map(p => `
+        <a href="${p.pdf ? encodeURI(p.pdf) : '#'}" target="_blank" rel="noopener" class="document-card bg-surface-container-lowest border border-outline-variant p-gutter flex flex-col gap-4 transition-all cursor-pointer ${p.pdf ? '' : 'pointer-events-none opacity-60'}">
+            <div class="flex justify-between items-start">
+                <span class="material-symbols-outlined text-secondary text-4xl" data-icon="quiz">quiz</span>
+                <span class="font-label-sm text-label-sm text-outline">Evaluación</span>
+            </div>
+            <div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">${p.titulo}</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">${p.descripcion}</p>
+            </div>
+        </a>
+    `).join('');
+</script>
+</section>
+<!-- Proyectos Section -->
+<section class="py-20 border-t border-outline-variant" id="proyectos">
+<div class="flex items-baseline gap-4 mb-12">
+<div class="w-1 h-8 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Proyectos</h2>
+</div>
+<div class="grid grid-cols-1 gap-gutter" id="proyectos-container"></div>
+<script>
+    document.getElementById('proyectos-container').innerHTML = SITE_DATA.proyectos.map(proy => `
+        <a href="${proy.link ? encodeURI(proy.link) : '#'}" target="_blank" rel="noopener" class="document-card group bg-surface-container-lowest border border-outline-variant p-gutter flex flex-col gap-4 transition-all cursor-pointer ${proy.link ? '' : 'pointer-events-none opacity-60'}">
+            <div class="flex justify-between items-start">
+                <span class="material-symbols-outlined text-primary text-4xl" data-icon="picture_as_pdf">picture_as_pdf</span>
+                <span class="font-label-sm text-label-sm text-outline">PDF</span>
+            </div>
+            <div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">${proy.titulo}</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">${proy.descripcion}</p>
+            </div>
+            <div class="mt-auto pt-4 border-t border-outline-variant flex justify-end items-center">
+                <span class="text-primary font-label-md text-label-md flex items-center gap-1">Ver <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span></span>
+            </div>
+        </a>
+    `).join('');
+</script>
+</section>
+<!-- Proyecto Final Section -->
+<section class="py-20 border-t-4 border-primary bg-surface-container-lowest mb-20 px-gutter" id="final">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-display text-headline-lg text-primary mb-2">Proyecto Final</h2>
+<p class="font-body-lg text-body-lg text-secondary">Investigación e Implementación Básica de un Portal Cautivo para el control de acceso a una red Wi-Fi</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Articulo Cientifico -->
+<div class="group border border-outline-variant p-gutter hover:border-primary transition-all flex flex-col items-center text-center gap-4 bg-white">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="description">description</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Informe Final</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" id="articulo-descripcion"></p>
+<a class="mt-4 text-primary font-bold hover:underline flex items-center gap-2" id="articulo-link" href="#" target="_blank" rel="noopener">
+                            Descargar Informe <span class="material-symbols-outlined" data-icon="download">download</span>
+</a>
+</div>
+<!-- Presentacion del Proyecto Final -->
+<div class="group border border-outline-variant p-gutter hover:border-primary transition-all flex flex-col items-center text-center gap-4 bg-white">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="slideshow">slideshow</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Presentación</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" id="presentacion-pf-descripcion"></p>
+<a class="mt-4 text-primary font-bold hover:underline flex items-center gap-2" id="presentacion-pf-link" href="#" target="_blank" rel="noopener">
+                            Descargar Presentación <span class="material-symbols-outlined" data-icon="download">download</span>
+</a>
+</div>
+</div>
+<script>
+    document.getElementById('articulo-descripcion').textContent = SITE_DATA.proyectoFinal.articulo.descripcion;
+    document.getElementById('articulo-link').href = SITE_DATA.proyectoFinal.articulo.pdf ? encodeURI(SITE_DATA.proyectoFinal.articulo.pdf) : '#';
+    document.getElementById('presentacion-pf-descripcion').textContent = SITE_DATA.proyectoFinal.presentacion.descripcion;
+    document.getElementById('presentacion-pf-link').href = SITE_DATA.proyectoFinal.presentacion.pdf ? encodeURI(SITE_DATA.proyectoFinal.presentacion.pdf) : '#';
+</script>
+</div>
+</section>
+</div> <!-- /panel-asignaciones -->
+
+<!-- ===================== PANEL: CONTENIDO DEL CURSO ===================== -->
+<div id="panel-curso" class="tab-panel">
+
+<!-- Presentación -->
+<header class="py-16 md:py-24 flex flex-col items-center text-center border-b border-outline-variant mb-4" id="presentacion">
+<div class="w-16 h-1 bg-primary mb-unit*4"></div>
+<h1 class="font-display text-display text-primary max-w-3xl mb-unit*4">Redes Informáticas</h1>
+<p class="font-headline-md text-headline-md text-secondary">Prof. Yarisol Castillo</p>
+<!-- Authors Section -->
+<div class="mt-12 flex flex-wrap justify-center gap-gutter text-on-surface-variant" id="autores-container"></div>
+<script>
+    document.getElementById('autores-container').innerHTML = SITE_DATA.autores.map(nombre => `
+        <div class="flex items-center gap-2 font-label-md text-label-md">
+            <span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+            ${nombre}
+        </div>
+    `).join('');
+</script>
+</header>
+<section class="py-20" id="programa">
+<div class="flex items-baseline gap-4 mb-12">
+<div class="w-1 h-8 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Contenido del Curso</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="contenido-curso-count"></span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter" id="contenido-curso-container"></div>
+<script>
+    document.getElementById('contenido-curso-count').textContent = `(${SITE_DATA.contenidoCurso.length} Documento${SITE_DATA.contenidoCurso.length === 1 ? '' : 's'})`;
+    document.getElementById('contenido-curso-container').innerHTML = SITE_DATA.contenidoCurso.map(doc => `
+        <a href="${doc.pdf ? encodeURI(doc.pdf) : '#'}" target="_blank" rel="noopener" class="document-card group bg-surface-container-lowest border border-outline-variant p-gutter flex flex-col gap-4 transition-all cursor-pointer ${doc.pdf ? '' : 'pointer-events-none opacity-60'}">
+            <div class="flex justify-between items-start">
+                <span class="material-symbols-outlined text-primary text-4xl" data-icon="menu_book">menu_book</span>
+                <span class="font-label-sm text-label-sm text-outline">PDF</span>
+            </div>
+            <div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">${doc.titulo}</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">${doc.descripcion}</p>
+            </div>
+            <div class="mt-auto pt-4 border-t border-outline-variant flex justify-end items-center">
+                <span class="text-primary font-label-md text-label-md flex items-center gap-1">Ver <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span></span>
+            </div>
+        </a>
+    `).join('');
+</script>
+</section>
+</div> <!-- /panel-curso -->
+
+<!-- ===================== PANEL: MATERIALES ===================== -->
+<div id="panel-materiales" class="tab-panel hidden">
+<section class="py-20" id="materiales">
+<div class="flex items-baseline gap-4 mb-12">
+<div class="w-1 h-8 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Materiales</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="materiales-count"></span>
+</div>
+<div id="materiales-container" class="flex flex-col gap-16"></div>
+<script>
+    const totalMateriales = SITE_DATA.materiales.reduce((acc, mod) => acc + mod.items.length, 0);
+    document.getElementById('materiales-count').textContent = `(${totalMateriales} Documentos en ${SITE_DATA.materiales.length} módulos)`;
+    document.getElementById('materiales-container').innerHTML = SITE_DATA.materiales.map((mod, idx) => `
+        <div id="modulo${idx + 1}">
+            <h3 class="font-headline-md text-headline-md text-secondary mb-6 pb-2 border-b border-outline-variant">${mod.modulo}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                ${mod.items.map(item => `
+                    <a href="${item.pdf ? encodeURI(item.pdf) : '#'}" target="_blank" rel="noopener" class="document-card group bg-surface-container-lowest border border-outline-variant p-gutter flex flex-col gap-4 transition-all cursor-pointer ${item.pdf ? '' : 'pointer-events-none opacity-60'}">
+                        <div class="flex justify-between items-start">
+                            <span class="material-symbols-outlined text-primary text-4xl" data-icon="picture_as_pdf">picture_as_pdf</span>
+                            <span class="font-label-sm text-label-sm text-outline">PDF</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-on-surface mb-2">${item.titulo}</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant">${item.descripcion}</p>
+                        </div>
+                        <div class="mt-auto pt-4 border-t border-outline-variant flex justify-end items-center">
+                            <span class="text-primary font-label-md text-label-md flex items-center gap-1">Ver <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span></span>
+                        </div>
+                    </a>
+                `).join('')}
+            </div>
+        </div>
+    `).join('');
+</script>
+</section>
+</div> <!-- /panel-materiales -->
+
+</main>
+</div> <!-- /md:pl-60 wrapper -->
+</div> <!-- /md:flex wrapper -->
+<!-- Footer -->
+<footer class="relative z-50 w-full py-unit*10 px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-4 bg-surface-container-low border-t border-outline-variant">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-headline-sm text-headline-sm font-semibold text-primary">Portafolio de Redes Informáticas</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-80 mt-1">© 2026 Redes Informáticas - Portafolio Académico - 2IL-141</p>
+</footer>
+<script>
+        document.getElementById('syllabus-link').href = encodeURI(SITE_DATA.syllabus);
+</script>
+<script>
+        // Micro-interaction for active nav link (solo aplica dentro del panel Asignaciones)
+        window.addEventListener('scroll', () => {
+            if (currentTab !== 'asignaciones') return;
+
+            const sections = ['laboratorios', 'parciales', 'proyectos', 'final'];
+            let current = '';
+
+            sections.forEach(section => {
+                const element = document.getElementById(section);
+                if (element) {
+                    const rect = element.getBoundingClientRect();
+                    if (rect.top <= 100) {
+                        current = section;
+                    }
+                }
+            });
+
+            document.querySelectorAll('nav a').forEach(a => {
+                a.classList.remove('text-primary', 'font-bold', 'border-b-2', 'border-primary', 'pb-1');
+                a.classList.add('text-on-surface-variant');
+                if (a.getAttribute('href').includes(current)) {
+                    a.classList.remove('text-on-surface-variant');
+                    a.classList.add('text-primary', 'font-bold', 'border-b-2', 'border-primary', 'pb-1');
+                }
+            });
+        });
+    </script>
+<!-- Sistema de pestañas: Asignaciones / Contenido del Curso / Materiales -->
+<script>
+    // Secciones asociadas a cada pestaña, usadas por el scroll-spy
+    const sectionsByTab = {
+        asignaciones: ['laboratorios', 'parciales', 'proyectos', 'final'],
+        curso: ['presentacion', 'programa'],
+        materiales: ['modulo1', 'modulo2', 'modulo3']
+    };
+
+    let currentTab = 'curso';
+
+    function switchTab(tab) {
+        currentTab = tab;
+
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+        const panel = document.getElementById('panel-' + tab);
+        if (panel) panel.classList.remove('hidden');
+
+        document.querySelectorAll('.tab-btn, .tab-btn-mobile').forEach(b => {
+            b.classList.toggle('active-tab', b.getAttribute('data-tab') === tab);
+        });
+
+        // Mostrar solo el grupo de enlaces del menu superior que corresponde a la pestaña activa
+        document.querySelectorAll('.nav-links').forEach(g => {
+            const match = g.getAttribute('data-navfor') === tab;
+            g.classList.toggle('hidden', !match);
+            g.classList.toggle('flex', match);
+        });
+
+        window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+        history.replaceState(null, '', '#' + tab);
+    }
+
+    // Micro-interaction: resalta el enlace del menu superior segun la seccion visible,
+    // solo dentro del grupo de enlaces correspondiente a la pestaña activa.
+    window.addEventListener('scroll', () => {
+        const sections = sectionsByTab[currentTab] || [];
+        let current = '';
+
+        sections.forEach(section => {
+            const element = document.getElementById(section);
+            if (element) {
+                const rect = element.getBoundingClientRect();
+                if (rect.top <= 100) {
+                    current = section;
+                }
+            }
+        });
+
+        document.querySelectorAll('.nav-links[data-navfor="' + currentTab + '"] a').forEach(a => {
+            a.classList.remove('text-primary', 'font-bold', 'border-b-2', 'border-primary', 'pb-1');
+            a.classList.add('text-on-surface-variant');
+            if (current && a.getAttribute('href').includes(current)) {
+                a.classList.remove('text-on-surface-variant');
+                a.classList.add('text-primary', 'font-bold', 'border-b-2', 'border-primary', 'pb-1');
+            }
+        });
+    });
+
+    // Al cargar la pagina, respeta el hash si apunta a una pestaña valida
+    // (por defecto la pestaña inicial es "Contenido del Curso")
+    window.addEventListener('DOMContentLoaded', () => {
+        const hash = window.location.hash.replace('#', '');
+        if (hash === 'asignaciones' || hash === 'materiales') {
+            switchTab(hash);
+        }
+    });
+</script>
+</body></html>
